@@ -32,15 +32,7 @@ series = {CIKM '26}
 
 ***
 ## Paper Abstract
-Feature transformation improves predictive performance on tabular data by constructing informative abstractions from raw features.
-Recent generative approaches encode transformation knowledge into continuous embedding spaces for efficient exploration of candidate strategies, but face three key limitations:
-1) overlooking hierarchical relationships between low-level features, operations, and high-level abstractions;
-2) enforcing order-sensitive embeddings on inherently permutation-invariant transformation sequences, introducing systematic bias;
-and 3) relying on gradient-based search ill-suited to non-convex transformation spaces.
-We propose a framework with two complementary components.
-First, a permutation-invariant hierarchical module captures interactions across features, operations, and abstraction levels, with a self-attention pooling mechanism that maps semantically equivalent structures to consistent embeddings aligned with downstream performance.
-Second, a policy-guided multi-objective reinforcement learning strategy initializes search from empirically strong seeds and jointly optimizes predictive accuracy and transformation efficiency.
-Extensive experiments on diverse tabular benchmarks demonstrate the effectiveness and robustness of our framework against strong baselines.
+Feature transformation improves predictive performance on tabular data by constructing informative abstractions from raw features. Recent generative approaches encode transformation knowledge into continuous embedding spaces for efficient exploration of candidate strategies, but face three key limitations: 1) overlooking hierarchical relationships between low-level features, operations, and high-level abstractions; 2) enforcing order-sensitive embeddings on inherently permutation-invariant transformation sequences, introducing systematic bias; and 3) relying on gradient-based search ill-suited to non-convex transformation spaces. We propose a framework with two complementary components. First, a permutation-invariant hierarchical module captures interactions across features, operations, and abstraction levels, with a self-attention pooling mechanism that maps semantically equivalent structures to consistent embeddings aligned with downstream performance. Second, a policy-guided multi-objective reinforcement learning strategy initializes search from empirically strong seeds and jointly optimizes predictive accuracy and transformation efficiency. Extensive experiments on diverse tabular benchmarks demonstrate the effectiveness and robustness of our framework against strong baselines.
 ***
 
 
