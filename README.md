@@ -2,7 +2,7 @@
 
 ## Basic info:
 This is the release code for :
-[Hierarchical and Permutation-Invariant Feature Transformation Learning via Policy-Guided Embedding Search](https://arxiv.org/abs/2609.10225) \(PHER\)
+[Hierarchical and Permutation-Invariant Feature Transformation Learning via Policy-Guided Embedding Search](https://arxiv.org/abs/2609.10225) (PHER)
 which is accepted by CIKM 2026!
 
 Paper (ACM DL): https://doi.org/10.1145/3799682.3840882
